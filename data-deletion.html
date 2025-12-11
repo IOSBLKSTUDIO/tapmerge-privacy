@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suppression des Données - TapMerge</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo h1 {
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .logo p {
+            color: #666;
+            font-size: 0.9em;
+        }
+        h2 {
+            color: #1a1a2e;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        h3 {
+            color: #16213e;
+            margin: 20px 0 10px 0;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .warning {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .info {
+            background: #f0f4ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+        }
+        .method {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+        .method h3 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin: 15px 0;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        .step-content {
+            flex: 1;
+        }
+        .contact-form {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+        .contact-form h2 {
+            color: white;
+            border: none;
+            margin-top: 0;
+        }
+        .contact-form a {
+            color: #fff;
+            text-decoration: underline;
+        }
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .data-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .data-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .data-item strong {
+            display: block;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>TapMerge</h1>
+            <p>Suppression des Données Utilisateur</p>
+        </div>
+
+        <div class="info">
+            <strong>Votre vie privée compte.</strong> Vous avez le droit de demander la suppression de vos données personnelles à tout moment. Cette page explique comment procéder et quelles données seront supprimées.
+        </div>
+
+        <h2>Quelles données seront supprimées ?</h2>
+        <p>Lorsque vous demandez la suppression de votre compte, les données suivantes seront définitivement effacées :</p>
+
+        <div class="data-list">
+            <div class="data-item">
+                <strong>Profil</strong>
+                Nom, email, photo
+            </div>
+            <div class="data-item">
+                <strong>Progression</strong>
+                Score, niveau, pièces
+            </div>
+            <div class="data-item">
+                <strong>Succès</strong>
+                Tous les succès débloqués
+            </div>
+            <div class="data-item">
+                <strong>Achats</strong>
+                Historique des power-ups
+            </div>
+            <div class="data-item">
+                <strong>Statistiques</strong>
+                Temps de jeu, parties
+            </div>
+            <div class="data-item">
+                <strong>Classement</strong>
+                Position dans les leaderboards
+            </div>
+        </div>
+
+        <div class="warning">
+            <strong>Attention :</strong> La suppression est <strong>irréversible</strong>. Toute votre progression de jeu sera perdue et ne pourra pas être récupérée. Les achats in-app seront également perdus.
+        </div>
+
+        <h2>Comment supprimer vos données ?</h2>
+
+        <div class="method">
+            <h3>Méthode 1 : Depuis l'application (Recommandé)</h3>
+            <p>Le moyen le plus simple de supprimer votre compte :</p>
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">Ouvrez TapMerge sur votre appareil</div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">Accédez au menu <strong>Paramètres</strong> (icône engrenage)</div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">Appuyez sur <strong>Mon Compte</strong> ou <strong>Profil</strong></div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">Faites défiler vers le bas et appuyez sur <strong>Supprimer mon compte</strong></div>
+            </div>
+            <div class="step">
+                <div class="step-number">5</div>
+                <div class="step-content">Confirmez la suppression en suivant les instructions</div>
+            </div>
+
+            <p style="margin-top: 20px; color: #666;"><em>Vos données seront supprimées immédiatement.</em></p>
+        </div>
+
+        <div class="method">
+            <h3>Méthode 2 : Par email</h3>
+            <p>Si vous ne pouvez pas accéder à l'application, envoyez-nous un email :</p>
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">Envoyez un email à <strong>contact@blkstudio.fr</strong></div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    Incluez dans votre email :
+                    <ul style="margin-top: 10px;">
+                        <li>Objet : "Demande de suppression de compte TapMerge"</li>
+                        <li>L'adresse email associée à votre compte</li>
+                        <li>Votre nom d'utilisateur dans le jeu (si connu)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">Nous traiterons votre demande sous <strong>48 heures</strong></div>
+            </div>
+
+            <p style="margin-top: 20px; color: #666;"><em>Vous recevrez une confirmation par email une fois la suppression effectuée.</em></p>
+        </div>
+
+        <h2>Délai de suppression</h2>
+        <ul>
+            <li><strong>Suppression depuis l'app</strong> : immédiate</li>
+            <li><strong>Suppression par email</strong> : sous 48 heures ouvrées</li>
+            <li><strong>Suppression des sauvegardes</strong> : sous 30 jours maximum</li>
+        </ul>
+
+        <h2>Données conservées</h2>
+        <p>Certaines données anonymisées peuvent être conservées à des fins statistiques et d'amélioration du service :</p>
+        <ul>
+            <li>Statistiques de jeu agrégées (sans identification personnelle)</li>
+            <li>Logs techniques anonymisés pour la sécurité</li>
+            <li>Données requises par la loi (factures, etc.)</li>
+        </ul>
+
+        <h2>Connexion via réseaux sociaux</h2>
+        <p>Si vous vous êtes connecté via Apple, Google ou Facebook :</p>
+        <ul>
+            <li>La suppression de votre compte TapMerge ne supprime <strong>pas</strong> votre compte sur ces services</li>
+            <li>Pour révoquer l'accès de TapMerge à ces comptes, consultez les paramètres de confidentialité de chaque service</li>
+        </ul>
+
+        <div class="contact-form">
+            <h2>Besoin d'aide ?</h2>
+            <p>Si vous avez des questions sur la suppression de vos données ou si vous rencontrez des difficultés :</p>
+            <p><strong>Email :</strong> <a href="mailto:contact@blkstudio.fr">contact@blkstudio.fr</a></p>
+            <p><strong>Objet :</strong> Suppression de compte TapMerge</p>
+            <a href="mailto:contact@blkstudio.fr?subject=Demande%20de%20suppression%20de%20compte%20TapMerge&body=Bonjour,%0A%0AJe souhaite supprimer mon compte TapMerge.%0A%0AEmail associé au compte : %0ANom d'utilisateur : %0A%0ACordialement" class="btn">Envoyer une demande</a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 BLK Studio. Tous droits réservés.</p>
+            <p><a href="privacy-policy.html" style="color: #667eea;">Politique de confidentialité</a></p>
+        </div>
+    </div>
+</body>
+</html>
